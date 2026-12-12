@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Laura in Finance — www.laurainfinance.com.au
 
-## Getting Started
+Marketing website for Laura Cayford, mortgage broker based in Woodlands, Perth WA.
 
-First, run the development server:
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+cp .env.example .env.local   # fill in your values
+pnpm dev                     # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Environment variables
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Variable | Required | Description |
+|---|---|---|
+| `RESEND_API_KEY` | Yes (for email) | Resend API key |
+| `ENQUIRY_TO_EMAIL` | Yes | Where enquiry emails are sent |
+| `ENQUIRY_FROM_EMAIL` | Yes | Sender address for Resend |
+| `NEXT_PUBLIC_SITE_URL` | Yes | Canonical site URL |
+| `TURNSTILE_SECRET_KEY` | No | Cloudflare Turnstile (optional) |
+| `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | No | Turnstile site key (optional) |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+| Command | Description |
+|---|---|
+| `pnpm dev` | Start development server |
+| `pnpm build` | Production build |
+| `pnpm start` | Start production server |
+| `pnpm lint` | Run ESLint |
+| `pnpm typecheck` | TypeScript type checking |
+| `pnpm test` | Run Vitest unit tests |
+| `pnpm check:placeholders` | Fail if any `[PLACEHOLDER` or `TODO` remain in source |
 
-To learn more about Next.js, take a look at the following resources:
+## Updating rate tables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Income tax (usually from 1 July each year)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit `lib/rates/au-income-tax.ts`. Add a new entry to the `AU_INCOME_TAX` array with the new year's brackets. Update `lastVerified`. Add matching tests in `lib/finance/__tests__/incomeTax.test.ts`.
 
-## Deploy on Vercel
+### WA stamp duty (usually with the state budget in May)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Edit `lib/rates/wa-duty.ts`. Update the bracket tables and/or first home owner rates. Update `lastVerified` and `effectiveFrom`. Add matching tests in `lib/finance/__tests__/stampDuty.test.ts`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Adding testimonials
+
+Edit `content/testimonials.ts`. Add a new object to the array with `name`, `initials`, `quote`, `loanType`, and set `placeholder: false`. Testimonials must be genuine and used with written permission.
+
+## Adding articles
+
+Edit `content/articles.ts`. Add a new article object with `slug`, `category`, `title`, and `summary`.
+
+## Tech stack
+
+- **Next.js 15** (App Router, RSC)
+- **TypeScript** (strict)
+- **Tailwind CSS v4** with CSS variable design tokens
+- **Zod** for form validation
+- **Resend** for email
+- **Vitest** for unit tests
+- **DM Serif Display** + **Manrope** fonts
