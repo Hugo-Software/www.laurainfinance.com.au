@@ -35,7 +35,7 @@ export function Hero() {
               <div className="mt-1.5 text-sm text-on-dark-muted">Lenders compared</div>
             </div>
             <div>
-              <div className="font-serif text-[40px] leading-none">10+</div>
+              <div className="font-serif text-[40px] leading-none">2+</div>
               <div className="mt-1.5 text-sm text-on-dark-muted">Years in lending</div>
             </div>
           </div>

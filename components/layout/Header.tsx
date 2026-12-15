@@ -5,12 +5,12 @@ import { MobileNav } from './MobileNav';
 import { Menu, X } from 'lucide-react';
 
 const navLinks = [
-  { label: 'Home loans', href: '#services' },
-  { label: 'Calculators', href: '#calculators' },
-  { label: 'About Laura', href: '#about' },
-  { label: 'Testimonials', href: '#reviews' },
-  { label: 'News', href: '#news' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home loans', href: '/#services' },
+  { label: 'Calculators', href: '/#calculators' },
+  { label: 'About Laura', href: '/#about' },
+  { label: 'Testimonials', href: '/#reviews' },
+  { label: 'News', href: '/#news' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export function Header() {
@@ -39,7 +39,7 @@ export function Header() {
         }`}
       >
         <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-x-8 gap-y-4 px-6 py-[18px]">
-          <a href="#top" className="flex items-baseline gap-2.5">
+          <a href="/" className="flex items-baseline gap-2.5">
             <span className="font-serif text-[28px] leading-none tracking-[-0.01em]">
               Laura <span className="italic text-brass-text">in</span> Finance
             </span>
@@ -63,7 +63,7 @@ export function Header() {
 
           <div className="flex items-center gap-4">
             <a
-              href="#contact"
+              href="/#contact"
               className="hidden min-[900px]:inline-flex items-center rounded-full bg-ink px-[22px] py-[13px] text-[15px] font-semibold text-on-dark no-underline hover:bg-ink/90 min-h-[44px] box-border"
             >
               Book a free chat

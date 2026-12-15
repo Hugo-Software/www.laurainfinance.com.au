@@ -48,9 +48,9 @@ export function AboutLaura() {
             the numbers, and I bring that same care to every client I work with.
           </p>
           <p className="mt-4 text-[17px] text-muted">
-            With over a decade of experience in lending and finance, I&apos;ve helped hundreds of
-            Western Australians find the right loan — from first home buyers taking their initial
-            step onto the property ladder, to seasoned investors growing their portfolios.
+            With a background in finance and a genuine passion for helping people, I&apos;ve guided
+            Western Australians through every kind of loan — from first home buyers taking their
+            initial step onto the property ladder, to investors growing their portfolios.
           </p>
 
           <div className="mt-9 grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4">
