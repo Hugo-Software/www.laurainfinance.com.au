@@ -46,7 +46,7 @@ export function Hero() {
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[220px_220px_20px_20px] border border-[#3B504C] bg-[#2A3D3A]">
             <Image
               src="/images/laura-hero.jpg"
-              alt="Laura Cayford, mortgage broker, smiling at home"
+              alt="Laura Cayford, mortgage broker"
               fill
               priority
               className="object-cover object-[50%_22%]"

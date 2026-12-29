@@ -17,7 +17,7 @@ export function AboutLaura() {
           <div className="relative aspect-square w-full overflow-hidden rounded-3xl border border-[#DDD4C5] bg-sand">
             <Image
               src="/images/laura-about.jpg"
-              alt="Laura Cayford in a blue floral dress"
+              alt="Laura Cayford, mortgage broker"
               fill
               className="object-cover object-[50%_18%]"
               sizes="(max-width: 900px) 100vw, 400px"
