@@ -12,8 +12,9 @@ export function generateStaticParams() {
   return locations.map((l) => ({ slug: l.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const location = locations.find((l) => l.slug === params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const location = locations.find((l) => l.slug === slug);
   if (!location) return {};
 
   return {
@@ -38,8 +39,9 @@ const services = [
   'SMSF lending',
 ];
 
-export default function LocationPage({ params }: { params: { slug: string } }) {
-  const location = locations.find((l) => l.slug === params.slug);
+export default async function LocationPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const location = locations.find((l) => l.slug === slug);
   if (!location) notFound();
 
   const jsonLd = {
