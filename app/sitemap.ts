@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { articles } from '@/content/articles';
 import { locations } from '@/content/locations';
+import { services } from '@/content/services';
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.laurainfinance.com.au';
 
@@ -27,5 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticPages, ...articlePages, ...locationPages];
+  const servicePages: MetadataRoute.Sitemap = services.map((s) => ({
+    url: `${baseUrl}/services/${s.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
+
+  return [...staticPages, ...servicePages, ...articlePages, ...locationPages];
 }

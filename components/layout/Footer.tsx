@@ -1,11 +1,11 @@
 import { site } from '@/lib/site';
 
 const financeLinks = [
-  { label: 'Home loans', href: '/#services' },
-  { label: 'Investment loans', href: '/#services' },
-  { label: 'Construction loans', href: '/#services' },
-  { label: 'Refinancing', href: '/#services' },
-  { label: 'Commercial finance', href: '/#services' },
+  { label: 'Home loans', href: '/services/home-loans' },
+  { label: 'Investment loans', href: '/services/investment-loans' },
+  { label: 'Construction loans', href: '/services/construction-loans' },
+  { label: 'Refinancing', href: '/services/refinancing' },
+  { label: 'Commercial finance', href: '/services/commercial-finance' },
 ];
 
 const exploreLinks = [
