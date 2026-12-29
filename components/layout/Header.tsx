@@ -5,11 +5,10 @@ import { MobileNav } from './MobileNav';
 import { Menu, X } from 'lucide-react';
 
 const navLinks = [
-  { label: 'Home loans', href: '/#services' },
-  { label: 'Calculators', href: '/#calculators' },
-  { label: 'About Laura', href: '/#about' },
-  { label: 'Testimonials', href: '/#reviews' },
-  { label: 'News', href: '/#news' },
+  { label: 'Services', href: '/services' },
+  { label: 'Calculators', href: '/calculators' },
+  { label: 'About', href: '/#about' },
+  { label: 'News', href: '/news' },
   { label: 'Contact', href: '/#contact' },
 ];
 
