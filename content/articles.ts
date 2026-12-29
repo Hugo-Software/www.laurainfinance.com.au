@@ -25,4 +25,22 @@ export const articles: Article[] = [
     title: 'Fixed, variable or split?',
     summary: "How to choose a rate type that fits your plans — and your nerves.",
   },
+  {
+    slug: 'how-much-can-i-borrow',
+    category: 'Guides',
+    title: 'How much can I borrow for a home loan?',
+    summary: 'The factors lenders look at and how to estimate your borrowing power.',
+  },
+  {
+    slug: 'refinancing-guide',
+    category: 'Refinancing',
+    title: 'Should I refinance my home loan?',
+    summary: 'When switching lenders makes sense, what it costs and how the process works.',
+  },
+  {
+    slug: 'stamp-duty-wa-guide',
+    category: 'Buying',
+    title: 'Stamp duty in WA: what you need to know',
+    summary: 'How transfer duty works, what you\'ll pay, and how to reduce it.',
+  },
 ];
