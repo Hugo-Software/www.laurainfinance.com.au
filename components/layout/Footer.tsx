@@ -1,19 +1,29 @@
 import { site } from '@/lib/site';
 
 const financeLinks = [
-  { label: 'Home loans', href: '#services' },
-  { label: 'Investment loans', href: '#services' },
-  { label: 'Construction loans', href: '#services' },
-  { label: 'Refinancing', href: '#services' },
-  { label: 'Commercial finance', href: '#services' },
+  { label: 'Home loans', href: '/#services' },
+  { label: 'Investment loans', href: '/#services' },
+  { label: 'Construction loans', href: '/#services' },
+  { label: 'Refinancing', href: '/#services' },
+  { label: 'Commercial finance', href: '/#services' },
 ];
 
 const exploreLinks = [
-  { label: 'Calculators', href: '#calculators' },
-  { label: 'About Laura', href: '#about' },
-  { label: 'Testimonials', href: '#reviews' },
-  { label: 'News', href: '#news' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Calculators', href: '/calculators' },
+  { label: 'About Laura', href: '/#about' },
+  { label: 'Testimonials', href: '/#reviews' },
+  { label: 'News', href: '/news' },
+  { label: 'Contact', href: '/#contact' },
+];
+
+const locationLinks = [
+  { label: 'Perth', href: '/mortgage-broker/perth' },
+  { label: 'Joondalup', href: '/mortgage-broker/joondalup' },
+  { label: 'Fremantle', href: '/mortgage-broker/fremantle' },
+  { label: 'Rockingham', href: '/mortgage-broker/rockingham' },
+  { label: 'Mandurah', href: '/mortgage-broker/mandurah' },
+  { label: 'Albany', href: '/mortgage-broker/albany' },
+  { label: 'Bunbury', href: '/mortgage-broker/bunbury' },
 ];
 
 export function Footer() {
@@ -47,6 +57,14 @@ export function Footer() {
             <div className="flex flex-col gap-2.5">
               <div className="font-bold text-on-dark">Explore</div>
               {exploreLinks.map((l) => (
+                <a key={l.label} href={l.href} className="text-on-dark-muted no-underline hover:text-brass-light">
+                  {l.label}
+                </a>
+              ))}
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <div className="font-bold text-on-dark">Areas</div>
+              {locationLinks.map((l) => (
                 <a key={l.label} href={l.href} className="text-on-dark-muted no-underline hover:text-brass-light">
                   {l.label}
                 </a>
